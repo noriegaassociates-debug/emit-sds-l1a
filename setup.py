@@ -28,7 +28,7 @@ setuptools.setup(
     ],
     python_requires=">=3.10",
     install_requires=[
-        "ait-core==2.5.2",
+        "ait-core==2.6.1",
         "h5netcdf>=1.7.3",
         "matplotlib>=3.10.7",
         "numpy>=2.2.6",
